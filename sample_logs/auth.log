@@ -1,0 +1,10 @@
+May 22 10:15:32 server1 sshd[12345]: Failed password for invalid user admin from 192.168.1.100 port 52342 ssh2
+May 22 10:15:34 server1 sshd[12345]: Failed password for root from 192.168.1.100 port 52343 ssh2
+May 22 10:15:36 server1 sshd[12345]: Failed password for root from 192.168.1.100 port 52344 ssh2
+May 22 10:15:38 server1 sshd[12345]: Failed password for root from 192.168.1.100 port 52345 ssh2
+May 22 10:15:40 server1 sshd[12345]: Failed password for root from 192.168.1.100 port 52346 ssh2
+May 22 10:16:00 server1 sshd[12345]: Failed password for root from 192.168.1.100 port 52347 ssh2
+May 22 10:20:00 server1 sshd[12346]: Accepted password for myuser from 10.0.0.5 port 22 ssh2
+May 22 10:25:12 server1 sshd[12350]: Failed password for ubuntu from 203.0.113.42 port 3321 ssh2
+May 22 10:25:15 server1 sshd[12350]: Failed password for ubuntu from 203.0.113.42 port 3321 ssh2
+May 22 10:28:00 server1 sudo: myuser : TTY=pts/0 ; PWD=/home/myuser ; USER=root ; COMMAND=/bin/cat /etc/shadow

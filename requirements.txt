@@ -1,0 +1,4 @@
+# This project uses only Python Standard Library modules (re, csv, argparse, etc.).
+# No external pip packages are required for the core functionality.
+# If you add colorama later, you would list it here:
+# colorama==0.4.6

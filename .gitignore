@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Ignore generated reports but keep the folder structure
+reports/*
+!reports/.gitkeep
+
+# Ignore generated logs but keep the folder structure
+logs/*
+!logs/.gitkeep
+
+# Ignore the simulator attack logs
+sample_logs/live_attack.log
